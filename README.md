@@ -55,7 +55,7 @@ These are commercial or enterprise projects. Their source code is private due to
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **LicitaGoias** | Data pipeline for collecting, normalizing, classifying, and reporting public procurement opportunities. | Python, SQLite, Pandas, Playwright |
-| **MetaHub** | Enterprise operations platform combining administrative workflows, data management, notifications, and role-based access control. Developed in a professional team environment. | Next.js, React, TypeScript, .NET, PostgreSQL |
+| **MetaHub** | Enterprise operations platform combining administrative workflows, data management, notifications, and role-based access control. Developed in a professional team environment. | Next.js, React, TypeScript, PostgreSQL |
 
 ## Public Projects
 

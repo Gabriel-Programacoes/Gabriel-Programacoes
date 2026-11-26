@@ -1,16 +1,13 @@
-# Hi, I'm Gabriel
+# Hi, I'm Gabriel Barbosa
 
-Full-stack developer building business applications, web products, and data automation tools.
-
-I work across the stack with TypeScript, React, Next.js, Node.js, Python, and PostgreSQL — from database modeling and backend services to accessible, production-ready interfaces.
+Full-Stack Developer focused on production business platforms, Windows desktop applications, REST APIs, and data pipelines using React, Next.js, TypeScript, Node.js, Python, and C#/.NET.
 
 ## About me
 
-- Building responsive and accessible web applications with Next.js, React, TypeScript, Tailwind CSS, and Radix UI.
-- Developing backend services and relational data models with Node.js, PostgreSQL, and Prisma.
-- Creating Python pipelines for data collection, normalization, classification, and report generation.
-- Experienced in integrating modern frontends with enterprise systems and multidisciplinary development workflows.
-- Focused on maintainability, security, clear architecture, and solving real operational problems.
+- Building authenticated web platforms and interactive interfaces with Next.js 15, React, TypeScript, Tailwind CSS, and shadcn/ui.
+- Shipping desktop software in production with C#/.NET 10, WebView2, React, XMPP, and Velopack auto-updates.
+- Designing backend APIs and data pipelines with Python, FastAPI, Node.js, PostgreSQL, SQLAlchemy, Alembic, and Prisma.
+- Writing automated tests across the stack using Vitest, Testing Library, Pytest, and Playwright.
 
 ## Tech Stack
 
@@ -19,59 +16,55 @@ I work across the stack with TypeScript, React, Next.js, Node.js, Python, and Po
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Next.js](https://img.shields.io/badge/next.js-%23000000.svg?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+![Three.js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white)
 
-### Backend, Database & Automation
+### Backend & Data
 
 ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
-### Tools & Version Control
+### Testing & DevOps
 
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 
-## Production Product
+## Production & Private Systems
 
-### Desempata
+> Source code for these systems remains private due to corporate or commercial intellectual property requirements.
 
-Desempata is a publicly available decision-making platform for groups. It supports shareable polls, anonymous voting, multiple decision methods, administrative workflows, and real-time updates.
-
-| Status | Tech Stack | Access |
+| Project | Role & Impact | Tech Stack |
 | :--- | :--- | :--- |
-| In production · Closed source | React, TypeScript, Node.js, PostgreSQL, Prisma, SSE | [Open Desempata](https://desempata.vercel.app) |
+| **MetaHub** | **Frontend Lead/Owner** — Internal enterprise operations platform (150+ active users, 1,100+ companies, 1,700+ legalization & 200+ corporate workflows). Replaced spreadsheets and tripled intake throughput (7/h to 23/h), integrated with corporate .NET REST API, SignalR real-time updates, and 35 test files. | Next.js 15, React, TypeScript, Tailwind CSS, shadcn/ui, SignalR, Vitest |
+| **Nexo** | **End-to-End Author** — Windows desktop messaging client in production (v1.1.2) for 100+ active users across 20+ departments. Cut internal support response time from 5 min to 1 min and eliminated lost context, with Openfire plugin integration, certificate pinning, and 11 test suites. | C#, .NET 10, React, TypeScript, Vite, WebView2, XMPP, Velopack |
+| **LicitaGoias** | **Creator** — Personal SaaS & automated PNCP procurement pipeline for Goiás. Features interest profiles, scheduled GitHub Actions sync, audited `/admin` observability panel, and 19 Pytest test files. | Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL, Supabase, Docker, Pytest |
 
-The application is available for public use, but its source code remains private due to intellectual property and commercial considerations.
-
-## Selected Private Work
-
-These are commercial or enterprise projects. Their source code is private due to intellectual property, contractual, or business requirements.
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **LicitaGoias** | Data pipeline for collecting, normalizing, classifying, and reporting public procurement opportunities. | Python, SQLite, Pandas, Playwright |
-| **MetaHub** | Enterprise operations platform combining administrative workflows, data management, notifications, and role-based access control. Developed in a professional team environment. | Next.js, React, TypeScript, PostgreSQL |
-
-## Public Projects
+## Public Repositories
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Landing Pages HUB** | Collection of production-oriented landing pages with independent visual identities, responsive interfaces, and isolated routes. | Next.js, React, TypeScript, Tailwind CSS, Framer Motion | [Live Demo](https://landingpages-hub.vercel.app) · [Repository](https://github.com/Gabriel-Programacoes/LandingPages) |
-| **Marketonic** | Full-stack inventory management system with stock alerts, expiration tracking, and a terminal-inspired interface. | React, TypeScript, Node.js, Express, PostgreSQL, Prisma | [Repository](https://github.com/Gabriel-Programacoes/Marketonic) |
+| **LandingPages Hub** | Portfolio hub hosting 6+ landing pages (client work & showcases) with isolated route groups, WebGL/3D scenes, and centralized registry. | Next.js, React, TypeScript, Tailwind CSS, Three.js, Framer Motion | [Live Demo](https://landingpages-hub.vercel.app) · [Repository](https://github.com/Gabriel-Programacoes/LandingPages) |
+| **GB Consultoria** | Client acquisition landing page with contextual WhatsApp CTAs and pre-diagnosis flow. | React, TypeScript, Vite, Motion | [Repository](https://github.com/Gabriel-Programacoes/GBConsult) |
+| **Marketonic** | Full-stack inventory management system with dashboard metrics, dynamic filters, and smart stock/expiration alerts. | React, TypeScript, Express, Prisma, PostgreSQL | [Repository](https://github.com/Gabriel-Programacoes/Marketonic) |
 
 ## Contact
 
-I'm open to discussing software development, professional opportunities, and interesting technical challenges.
-
-- **Email:** [bielg6055@gmail.com](mailto:bielg6055@gmail.com)
+- **Email:** [gabrielbarbosa.fdev@gmail.com](mailto:gabrielbarbosa.fdev@gmail.com)
 - **LinkedIn:** [linkedin.com/in/ghalvess](https://www.linkedin.com/in/ghalvess)
-- **Portfolio:** [https://landingpages-hub.vercel.app](https://landingpages-hub.vercel.app)
-- **Location:** Aparecida de Goiânia, Goiás, Brazil
+- **Portfolio:** [landingpages-hub.vercel.app](https://landingpages-hub.vercel.app)
+- **Location:** Aparecida de Goiânia, GO, Brazil
 
 ## GitHub Stats
 
